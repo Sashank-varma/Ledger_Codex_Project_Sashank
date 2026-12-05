@@ -23,12 +23,14 @@ npm install
 npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000). To use a different port, set the `PORT` environment variable before starting the app. For example, in PowerShell:
+After the server starts, open the local address printed in the terminal. By default, it is `http://localhost:3000`. This address works only on the computer running the server; GitHub does not host the app. If port 3000 is already in use, start ShopLedger on port 3001 with these two separate PowerShell commands:
 
 ```powershell
 $env:PORT = '3001'
 npm start
 ```
+
+Then open `http://localhost:3001` on the same computer.
 
 ## Tests
 
